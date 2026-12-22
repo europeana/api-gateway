@@ -24,7 +24,7 @@
                     },
                     "properties": {
                         "@id": "edc:properties",
-                        "@context": "https://raw.githubusercontent.com/europeana/api-gateway/refs/heads/DSP_CONTEXT/public/schema/context/edc/dataset.properties.jsonld"
+                        "@context": "/schema/context/edc/dataset.properties.jsonld"
                     }
                 }
             },
@@ -41,7 +41,7 @@
                     },
                     "properties": {
                         "@id": "edc:properties",
-                        "@context": "https://raw.githubusercontent.com/europeana/api-gateway/refs/heads/DSP_CONTEXT/public/schema/context/edc/catalog.properties.jsonld"
+                        "@context": "/schema/context/edc/catalog.properties.jsonld"
                     }
                 }
             },
@@ -60,7 +60,7 @@
                     "dataAddress": "edc:dataAddress",
                     "properties": {
                         "@id": "edc:properties",
-                        "@context": "https://raw.githubusercontent.com/europeana/api-gateway/refs/heads/DSP_CONTEXT/public/schema/context/edc/distribution.properties.jsonld"
+                        "@context": "/schema/context/edc/distribution.properties.jsonld"
                     }
                 }
             },
