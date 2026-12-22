@@ -24,7 +24,7 @@
                 "properties": {
                     "@id": "edc:properties",
                     "@context": {
-                        "@import": "dataset.properties.jsonld"
+                        "@import": "./dataset.properties.jsonld"
                     }
                 }
             }
@@ -45,7 +45,7 @@
                 "properties": {
                     "@id": "edc:properties",
                     "@context": {
-                        "@import": "distribution.properties.jsonld"
+                        "@import": "./distribution.properties.jsonld"
                     }
                 }
             }
