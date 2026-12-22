@@ -1,6 +1,6 @@
 {
     "@context": [
-        "https://eclipse-edc.github.io/Connector/context/management-context-v2.jsonld",
+        "https://eclipse-edc.github.io/Connector/context/management-context-v2.jsonld", 
         {
             "@vocab": "https://w3id.org/edc/v0.0.1/ns/",
             "xsd": "http://www.w3.org/2001/XMLSchema#",
