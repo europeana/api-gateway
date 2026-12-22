@@ -1,0 +1,186 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "edm": "http://www.europeana.eu/schemas/edm/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "spdx": "http://spdx.org/rdf/terms#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+
+    "title": {
+        "@id": "dct:title",
+        "@container": "@language"
+    },
+    "description": {
+        "@id": "dct:description",
+        "@container": "@language"
+    },
+    "documentation": {
+        "@id": "foaf:page",
+        "@type": "@id",
+        "@container": "@set"
+    },
+    "contentCategory": {
+        "@id": "edm:type",
+        "@container": "@set"
+    },
+    "language": {
+        "@id": "dct:language",
+        "@type": "@id",
+        "@container": "@set",
+        "@context": {
+            "@base": "http://publications.europa.eu/resource/authority/language/"
+        }
+    },
+    "license": {
+        "@id": "dct:license",
+        "@type": "@id"
+    },
+    "rights": {
+        "@container": "@set",
+        "@id": "http://purl.org/dc/terms/rights",
+        "@type": "@id"
+    },
+    "accessUrl": {
+        "@container": "@set",
+        "@id": "http://www.w3.org/ns/dcat#accessURL",
+        "@type": "@id"
+    },
+    "downloadUrl": {
+        "@container": "@set",
+        "@id": "http://www.w3.org/ns/dcat#downloadURL",
+        "@type": "@id"
+    },
+    "conformsTo": {
+        "@id": "dct:conformsTo",
+        "@type": "@id"
+    },
+    "format": {
+        "@id": "dct:format",
+        "@type": "@id",
+        "@context": {
+            "@base": "http://publications.europa.eu/resource/authority/file-type/"
+        }
+    },
+    "mediaType": {
+        "@id": "dcat:mediaType",
+        "@type": "@id",
+        "@context": {
+            "@base": "https://www.iana.org/assignments/media-types/"
+        }
+    },
+    "packagingFormat": {
+        "@id": "dcat:packageFormat",
+        "@type": "@id",
+        "@context": {
+            "@base": "https://www.iana.org/assignments/media-types/"
+        }
+    },
+    "compressionFormat": {
+        "@id": "dcat:compressFormat",
+        "@type": "@id",
+        "@context": {
+            "@base": "https://www.iana.org/assignments/media-types/"
+        }
+    },
+    "byteSize": {
+        "@id": "dcat:byteSize",
+        "@type": "xsd:nonNegativeInteger"
+    },
+    "checksum": {
+        "@id": "spdx:checksum",
+        "@type": "@id"
+    },
+    "Checksum": {
+        "@id": "http://spdx.org/rdf/terms#Checksum",
+        "@context": {
+            "algorithm": {
+                "@id": "spdx:algorithm",
+                "@type": "@id"
+            },
+            "checksumValue": {
+                "@id": "spdx:checksumValue",
+                "@type": "xsd:hexBinary"
+            }
+        }
+    },
+    "Concept": {
+        "@id": "skos:Concept",
+        "@context": {
+            "prefLabel": {
+                "@id": "skos:prefLabel",
+                "@container": "@language"
+            }
+        }
+    },
+    "Document": {
+        "@id": "foaf:Document",
+        "@context": {
+            "label": {
+                "@id": "rdfs:label",
+                "@container": "@language"
+            },
+            "format": {
+                "@id": "dct:format",
+                "@type": "@id",
+                "@context": {
+                    "@base": "http://publications.europa.eu/resource/authority/file-type/"
+                }
+            },
+            "value": {
+                "@id": "rdfs:value",
+                "@container": "@language"
+            }
+        }
+    },
+    "LinguisticSystem": {
+        "@id": "dct:LinguisticSystem",
+        "@context": {
+            "prefLabel": {
+                "@id": "skos:prefLabel",
+                "@container": "@language"
+            }
+        }
+    },
+    "MediaType": {
+        "@id": "dct:MediaType",
+        "@context": {
+            "prefLabel": {
+                "@id": "skos:prefLabel",
+                "@container": "@language"
+            },
+            "notation": "skos:notation"
+        }
+    },
+    "MediaTypeOrExtent": {
+        "@id": "dct:MediaTypeOrExtent",
+        "@context": {
+            "prefLabel": {
+                "@id": "skos:prefLabel",
+                "@container": "@language"
+            },
+            "notation": "skos:notation"
+        }
+    },
+    "RightsStatement": {
+        "@id": "dct:RightsStatement",
+        "@context": {
+            "description": {
+                "@id": "dct:description",
+                "@container": "@language"
+            }
+        }
+    },
+    "Standard": {
+        "@id": "dct:Standard",
+        "@context": {
+            "title": {
+                "@id": "dct:title",
+                "@container": "@language"
+            }
+        }
+    }
+  }
+}
