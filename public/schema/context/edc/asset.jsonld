@@ -24,7 +24,7 @@
             "properties": {
                 "@id": "edc:properties",
                 "@context": {
-                    "@import": "https://raw.githubusercontent.com/europeana/dsp/refs/heads/new-contexts/resources/context/dataset.properties.jsonld"
+                    "@import": "dataset.properties.jsonld"
                 }
             }
         }
@@ -45,7 +45,7 @@
             "properties": {
                 "@id": "edc:properties",
                 "@context": {
-                    "@import": "https://raw.githubusercontent.com/europeana/dsp/refs/heads/new-contexts/resources/context/distribution.properties.jsonld"
+                    "@import": "distribution.properties.jsonld"
                 }
             }
         }
