@@ -2,6 +2,7 @@
     "@context": {
   
         "@vocab": "https://w3id.org/edc/v0.0.1/ns/",
+        "@base": "https://api.test.eanadev.org/schema/context/edc/"
         "xsd": "http://www.w3.org/2001/XMLSchema#",
         "edc": "https://w3id.org/edc/v0.0.1/ns/",
         "dct": "http://purl.org/dc/terms/",
@@ -24,7 +25,7 @@
                 "properties": {
                     "@id": "edc:properties",
                     "@context": {
-                        "@import": "/schema/context/edc/dataset.properties.jsonld"
+                        "@import": "./dataset.properties.jsonld"
                     }
                 }
             }
@@ -45,7 +46,7 @@
                 "properties": {
                     "@id": "edc:properties",
                     "@context": {
-                        "@import": "/schema/context/edc/distribution.properties.jsonld"
+                        "@import": "./distribution.properties.jsonld"
                     }
                 }
             }
