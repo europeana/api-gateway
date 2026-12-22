@@ -20,7 +20,7 @@
                 "properties": {
                     "@id": "edc:properties",
                     "@context": {
-                        "@import": "https://raw.githubusercontent.com/europeana/dsp/refs/heads/new-contexts/resources/context/catalog.properties.jsonld"
+                        "@import": "catalog.properties.jsonld"
                     }
                 }
             }
